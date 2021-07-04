@@ -1,8 +1,15 @@
-Schauen Sie sich unser neustes Spiel Pixel Warrior an, besiegen sie die Bösen und retten sie die Galaxy vom bösen.
+### **KEPLER-622**
 
-Behalten Sie den News-Bereich im Spiel im Auge, um den Überblick über Ihr Spiel zu behalten. Folgen Sie uns in den sozialen Medien, um die neuesten Informationen zu erhalten und einen Einblick in die Arbeit des Teams zu erhalten. Sei kein Fremder und nimm am Gespräch teil.
+* Name: kepler-622 b
+* Stufe: Leicht
+* Lichtjahre entfernt: 929
+* Verschiedene Gegner: 5
+* Zum Planeten: [>> Zum Planeten <<](https://exoplanets.nasa.gov/eyes-on-exoplanets/#/planet/Kepler-622_b/)
 
-Pixel Warrior entwickelt sich ständig weiter. Wir hören auf unsere Community und versuchen alles zu ermöglichen.
+### **TAU CETI**
 
-✔️ PC
-✔️ Android
+* Name: Tau Ceti h
+* Stufe: Normal
+* Lichtjahre entfernt: 12
+* Verschiedene Gegner: 0
+* Zum Planeten: [>> Zum Planeten <<](https://exoplanets.nasa.gov/eyes-on-exoplanets/#/planet/tau_Cet_h/)
