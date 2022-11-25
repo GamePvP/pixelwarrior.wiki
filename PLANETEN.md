@@ -3,7 +3,6 @@
 > Name: kepler-622 b
 > Stufe: Leicht
 > Lichtjahre entfernt: 929
-> Verschiedene Gegner: 5
 > Zum Planeten: [>> Zum Planeten <<](https://exoplanets.nasa.gov/eyes-on-exoplanets/#/planet/Kepler-622_b/)
 
 ### **TAU CETI SYSTEM**
@@ -11,11 +10,17 @@
 > Name: Tau Ceti g
 > Stufe: Normal
 > Lichtjahre entfernt: 12
-> Verschiedene Gegner: 0
 > Zum Planeten: [>> Zum Planeten <<](https://exoplanets.nasa.gov/eyes-on-exoplanets/#/planet/tau_Cet_g/)
 
 > Name: Tau Ceti h
 > Stufe: Normal
 > Lichtjahre entfernt: 12
-> Verschiedene Gegner: 0
 > Zum Planeten: [>> Zum Planeten <<](https://exoplanets.nasa.gov/eyes-on-exoplanets/#/planet/tau_Cet_h/)
+
+
+### **K2-386 SYSTEM**
+
+> Name: K2-386 b
+> Stufe: Schwer
+> Lichtjahre entfernt: 1.398
+> Zum Planeten: [>> Zum Planeten <<](https://exoplanets.nasa.gov/eyes-on-exoplanets/#/planet/K2-386_b/)
