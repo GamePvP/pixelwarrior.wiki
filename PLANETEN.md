@@ -24,3 +24,10 @@
 > Stufe: Schwer
 > Lichtjahre entfernt: 1.398
 > Zum Planeten: [>> Zum Planeten <<](https://exoplanets.nasa.gov/eyes-on-exoplanets/#/planet/K2-386_b/)
+
+### **K2-14 SYSTEM**
+
+> Name: K2-14 b
+> Stufe: Normal
+> Lichtjahre entfernt: 1.187
+> Zum Planeten: [>> Zum Planeten <<](https://exoplanets.nasa.gov/eyes-on-exoplanets/#/planet/K2-14_b/)
